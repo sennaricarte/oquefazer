@@ -1524,24 +1524,6 @@
       "updatedAt": "2026-11-08T23:32:06.722Z"
     },
     {
-      "id": "pedreiro:./pedreiro/images/hero-621d1035.jpg",
-      "slug": "pedreiro",
-      "relPath": "./pedreiro/images/hero-621d1035.jpg",
-      "role": "hero",
-      "fileName": "hero-621d1035.jpg",
-      "alt": "Pedreiro trabalhando em obra de construção civil",
-      "title": "Pedreiro — O Que Faz",
-      "contextHeading": "Pedreiro — O Que Faz",
-      "contentHash": "d938ac518ebfce4b4e8cf7d5388f0fcf8fc496df5cb0df60ad73967c2073f230",
-      "sourceKey": "pexels:5502956",
-      "query": "pedreiro",
-      "reviewStatus": "approved",
-      "relevanceScore": 100,
-      "draft": false,
-      "fileExists": true,
-      "updatedAt": "2026-11-08T23:32:06.722Z"
-    },
-    {
       "id": "pintor:./pintor/images/hero-d6435181.jpg",
       "slug": "pintor",
       "relPath": "./pintor/images/hero-d6435181.jpg",
