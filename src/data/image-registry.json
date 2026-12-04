@@ -1180,24 +1180,6 @@
       "updatedAt": "2026-11-08T23:32:06.722Z"
     },
     {
-      "id": "gestor-de-fintech:./gestor-de-fintech/images/hero-fe2220d5.jpg",
-      "slug": "gestor-de-fintech",
-      "relPath": "./gestor-de-fintech/images/hero-fe2220d5.jpg",
-      "role": "hero",
-      "fileName": "hero-fe2220d5.jpg",
-      "alt": "Amigos usando smartwatch para pagamento sem contato em um café ao ar livre, atendidos por uma garçonete sorridente.",
-      "title": "Gestor de Fintech: O Que Faz, Salário e Carreira",
-      "contextHeading": "Gestor de Fintech: O Que Faz, Salário e Carreira",
-      "contentHash": "0500a044977bf712c5f1120ae09bda6a1d4b64731bf2e026215fd119076abbbf",
-      "sourceKey": "pexels:37594379",
-      "query": "fintech",
-      "reviewStatus": "approved",
-      "relevanceScore": 0,
-      "draft": false,
-      "fileExists": true,
-      "updatedAt": "2026-11-08T23:32:06.722Z"
-    },
-    {
       "id": "gestor-de-marketing:./gestor-de-marketing/images/hero-e6b7316d.jpg",
       "slug": "gestor-de-marketing",
       "relPath": "./gestor-de-marketing/images/hero-e6b7316d.jpg",
