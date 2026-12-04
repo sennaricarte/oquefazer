@@ -617,24 +617,6 @@
       "updatedAt": "2026-11-08T23:32:06.721Z"
     },
     {
-      "id": "desenvolvedor-de-software:./desenvolvedor-de-software/images/hero-131973ff.jpg",
-      "slug": "desenvolvedor-de-software",
-      "relPath": "./desenvolvedor-de-software/images/hero-131973ff.jpg",
-      "role": "hero",
-      "fileName": "hero-131973ff.jpg",
-      "alt": "Foto profissional grátis de ambiente de trabalho, aparelhos, área de trabalho",
-      "title": "Desenvolvedor de Software",
-      "contextHeading": "Desenvolvedor de Software",
-      "contentHash": "8ce9cec7a87e8dce0ef0e68bf93a3f030103fc8149a0f7161363c8f3be61de5d",
-      "sourceKey": "pexels:6804068",
-      "query": "desenvolvedor",
-      "reviewStatus": "approved",
-      "relevanceScore": 0,
-      "draft": false,
-      "fileExists": true,
-      "updatedAt": "2026-11-08T23:32:06.721Z"
-    },
-    {
       "id": "desenvolvedor-web:./desenvolvedor-web/images/hero-eeab9784.jpg",
       "slug": "desenvolvedor-web",
       "relPath": "./desenvolvedor-web/images/hero-eeab9784.jpg",
@@ -851,25 +833,6 @@
       "draft": false,
       "fileExists": true,
       "updatedAt": "2026-11-08T23:32:06.721Z"
-    },
-    {
-      "id": "engenheiro-de-cloud:./engenheiro-de-cloud/images/hero-96c061e2.jpg",
-      "slug": "engenheiro-de-cloud",
-      "relPath": "./engenheiro-de-cloud/images/hero-96c061e2.jpg",
-      "role": "hero",
-      "fileName": "hero-96c061e2.jpg",
-      "alt": "Vista Da Região Pobre Da Cidade   Es (Horizontal)",
-      "title": "Engenheiro de Cloud: O Que Faz, Salário e Carreira",
-      "contextHeading": "Engenheiro de Cloud: O Que Faz, Salário e Carreira",
-      "contentHash": "deeaac1cc87d84bfefacfb6c8f6c9f2afb011905237706babe01cf9f9614adad",
-      "sourceKey": "pexels:28819364",
-      "query": "cloud",
-      "reviewStatus": "approved",
-      "relevanceScore": 0,
-      "draft": false,
-      "fileExists": true,
-      "updatedAt": "2026-11-08T23:32:06.721Z",
-      "reviewNote": ""
     },
     {
       "id": "engenheiro-de-inteligencia-artificial:./engenheiro-de-inteligencia-artificial/images/hero-def0be11.jpg",
@@ -1089,25 +1052,6 @@
       "updatedAt": "2026-11-08T23:32:06.722Z"
     },
     {
-      "id": "especialista-em-inteligencia-artificial:./especialista-em-inteligencia-artificial/images/hero-36fbcc5a.jpg",
-      "slug": "especialista-em-inteligencia-artificial",
-      "relPath": "./especialista-em-inteligencia-artificial/images/hero-36fbcc5a.jpg",
-      "role": "hero",
-      "fileName": "hero-36fbcc5a.jpg",
-      "alt": "Foto profissional grátis de apaixonado, automação, avanço tecnológico",
-      "title": "Especialista em IA: O que faz, formação e mercado de trabalho",
-      "contextHeading": "Especialista em IA: O que faz, formação e mercado de trabalho",
-      "contentHash": "ee21f1a33c1c3d76d7d65f22bc8e22fca13fe1d75d50ed5111786deb001c79df",
-      "sourceKey": "pexels:8566470",
-      "query": "inteligencia",
-      "reviewStatus": "approved",
-      "relevanceScore": 0,
-      "draft": false,
-      "fileExists": true,
-      "updatedAt": "2026-11-08T23:32:06.722Z",
-      "reviewNote": ""
-    },
-    {
       "id": "especialista-em-marketing-digital:./especialista-em-marketing-digital/images/hero-3b841319.jpg",
       "slug": "especialista-em-marketing-digital",
       "relPath": "./especialista-em-marketing-digital/images/hero-3b841319.jpg",
@@ -1125,24 +1069,6 @@
       "fileExists": true,
       "updatedAt": "2026-11-08T23:32:06.722Z",
       "reviewNote": ""
-    },
-    {
-      "id": "especialista-em-telemedicina:./especialista-em-telemedicina/images/hero-9ffe4f31.jpg",
-      "slug": "especialista-em-telemedicina",
-      "relPath": "./especialista-em-telemedicina/images/hero-9ffe4f31.jpg",
-      "role": "hero",
-      "fileName": "hero-9ffe4f31.jpg",
-      "alt": "Foto profissional grátis de assistência ao paciente, assistência médica, caneta",
-      "title": "Especialista em Telemedicina: Salário, Carreira e Onde Atuar",
-      "contextHeading": "Especialista em Telemedicina: Salário, Carreira e Onde Atuar",
-      "contentHash": "89e6fb9e576a10bb115cfadb91acb8109b8d789be3dcf88d43e32e1b055b0e21",
-      "sourceKey": "pexels:7195317",
-      "query": "telemedicina",
-      "reviewStatus": "approved",
-      "relevanceScore": 0,
-      "draft": false,
-      "fileExists": true,
-      "updatedAt": "2026-11-08T23:32:06.722Z"
     },
     {
       "id": "farmaceutico:./farmaceutico/images/hero-081c6e9e.jpg",
