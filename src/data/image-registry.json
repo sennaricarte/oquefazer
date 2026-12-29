@@ -1631,6 +1631,22 @@
       "draft": false,
       "fileExists": true,
       "updatedAt": "2026-11-08T23:32:06.722Z"
+    },
+    {
+      "id": "profissionais-de-seo-funcoes-competencias-era-da-ia:./profissionais-de-seo-funcoes-competencias-era-da-ia/images/hero-c63f6953.jpg",
+      "slug": "profissionais-de-seo-funcoes-competencias-era-da-ia",
+      "relPath": "./profissionais-de-seo-funcoes-competencias-era-da-ia/images/hero-c63f6953.jpg",
+      "role": "hero",
+      "fileName": "hero-c63f6953.jpg",
+      "alt": "Equipe de profissionais reunida em volta de uma mesa com notebooks, analisando um projeto, com notas adesivas coloridas ao fundo",
+      "title": "Profissionais de SEO: funções, competências e como atuar na era da IA",
+      "contextHeading": "Profissionais de SEO: funções, competências e como atuar na era da IA",
+      "sourceKey": "pexels:7793699",
+      "query": "equipe de profissionais reunida notebooks escritório",
+      "reviewStatus": "approved",
+      "relevanceScore": 0,
+      "draft": false,
+      "fileExists": true
     }
   ]
 }
